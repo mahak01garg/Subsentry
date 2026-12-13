@@ -101,11 +101,9 @@ Copy-paste this row at the **end of the table** and fill your details:
 | <img src="https://github.com/amansharma264.png?size=80" width="48" alt="<amansharma264> avatar"> | **Aman Kumar** | I am Aman Sharma , final Year student , Sir Mvit Bangalore | [@amansharma264](https://github.com/amansharma264) |
 |<img src="https://github.com/vadithyaprashanth.png?size=80" width="48" alt="vadithyaprashanth avatar" /> | [@vadithyaprashanth](https://github.com/vadithyaprashanth) |
 |                 <img src="https://github.com/madhveshgupta.png?size=80" width="48" alt="madhveshgupta avatar">                 | **Madhvesh Gupta**                                                                                       | Second-year B.Tech CSE student at MNNIT Allahabad, passionate about Competitive Programming, Data Structures and Algorithms, and Backend Development.                                                                                                                                                                                                                                                                     |      [@madhveshgupta](https://github.com/madhveshgupta)      |
+| <img src="https://github.com/mahak01garg.png?size=80" width="48" alt="mahak01garg avatar"> | **Mahak Garg** | B.Tech CSE student at MNNIT Allahabad, interested in software development, DSA, and exploring open-source contributions. | [@mahak01garg](https://github.com/mahak01garg) |
+
 ---
-
 ## 🧩 Notes
-
 - If your GitHub avatar/name/link looks wrong, just edit **your row** (sometimes people paste the wrong GitHub URL by mistake).
 - Please **append** new entries at the end to avoid merge conflicts.
-
-| <img src="https://github.com/mahak01garg.png?size=80" width="48" alt="mahak01garg avatar"> | **Mahak Garg** | B.Tech CSE student at MNNIT Allahabad, interested in software development, DSA, and exploring open-source contributions. | [@mahak01garg](https://github.com/mahak01garg) |
